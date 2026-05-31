@@ -1,6 +1,6 @@
 {
   "name": "chatgpt-share-reader",
-  "version": "0.1.0",
+  "version": "0.1.0+codex.20260531114820",
   "description": "Extract visible messages from public ChatGPT shared conversation links.",
   "author": {
     "name": "jianliang00",
