@@ -1,0 +1,40 @@
+{
+  "name": "chatgpt-share-reader",
+  "version": "0.1.0",
+  "description": "Extract visible messages from public ChatGPT shared conversation links.",
+  "author": {
+    "name": "jianliang00",
+    "url": "https://github.com/jianliang00"
+  },
+  "homepage": "https://github.com/jianliang00/chatgpt-share-reader#readme",
+  "repository": "https://github.com/jianliang00/chatgpt-share-reader",
+  "license": "MIT",
+  "keywords": [
+    "codex",
+    "chatgpt",
+    "share-link",
+    "mcp",
+    "conversation"
+  ],
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "ChatGPT Share Reader",
+    "shortDescription": "Read public ChatGPT shared-link conversations.",
+    "longDescription": "Extracts the visible user and assistant messages from public ChatGPT share links and returns structured JSON plus Markdown for reuse in Codex.",
+    "developerName": "jianliang00",
+    "category": "Productivity",
+    "capabilities": [
+      "Read",
+      "Web"
+    ],
+    "defaultPrompt": [
+      "Read this ChatGPT share link.",
+      "Summarize this shared ChatGPT chat.",
+      "Convert this shared chat to Markdown."
+    ],
+    "brandColor": "#06B6D4",
+    "composerIcon": "./assets/logo.png",
+    "logo": "./assets/logo.png"
+  },
+  "mcpServers": "./.mcp.json"
+}

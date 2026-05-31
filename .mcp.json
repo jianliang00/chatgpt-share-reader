@@ -1,0 +1,12 @@
+{
+  "mcpServers": {
+    "chatgpt-share-reader": {
+      "command": "node",
+      "args": [
+        "--no-warnings",
+        "./src/server.mjs"
+      ],
+      "cwd": "."
+    }
+  }
+}

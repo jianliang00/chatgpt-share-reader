@@ -1,0 +1,34 @@
+{
+  "name": "chatgpt-share-reader",
+  "version": "0.1.0",
+  "description": "Extract visible messages from public ChatGPT shared conversation links.",
+  "type": "module",
+  "private": true,
+  "license": "MIT",
+  "author": "jianliang00",
+  "homepage": "https://github.com/jianliang00/chatgpt-share-reader#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/jianliang00/chatgpt-share-reader.git"
+  },
+  "bugs": {
+    "url": "https://github.com/jianliang00/chatgpt-share-reader/issues"
+  },
+  "keywords": [
+    "codex",
+    "chatgpt",
+    "share",
+    "mcp",
+    "plugin"
+  ],
+  "scripts": {
+    "smoke": "node --no-warnings ./scripts/smoke.mjs"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.29.0",
+    "zod": "^4.4.3"
+  },
+  "engines": {
+    "node": ">=22.5.0"
+  }
+}
